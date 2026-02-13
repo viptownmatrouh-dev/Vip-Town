@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة موسّعة مع مساحات إعلانية | VIP TOWN</title>
+    <meta name="description" content="VIP TOWN - شركة متخصصة في التسويق الرقمي وتطوير المواقع والتطبيقات في مصر">
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="styles.min.css" rel="stylesheet">
+    <link rel="icon" href="https://l.top4top.io/p_3669gm7v61.png" type="image/png">
+    <style>
+        .expanded-layout {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 100px 20px 60px;
+        }
+
+        .main-content {
+            min-height: 100vh;
+        }
+
+        .content-section {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+
+        .ad-top-banner {
+            width: 100%;
+            height: 90px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            font-weight: 700;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .ad-sidebar-space {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
+        .ad-inline {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 15px;
+            padding: 30px;
+            color: white;
+            text-align: center;
+            margin: 40px 0;
+            box-shadow: 0 8px 25px rgba(240, 147, 251, 0.3);
+        }
+
+        @media (max-width: 968px) {
+            .expanded-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .ad-sidebar-space {
+                position: relative;
+                top: 0;
+            }
+        }
+    </style>
+
+    <!-- Google Analytics (replace G-EFBRE7K662 with your ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EFBRE7K662"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EFBRE7K662');</script>
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="VIP TOWN">
+    <!-- RSS -->
+    <link rel="alternate" type="application/rss+xml" title="مدونة VIP TOWN" href="https://viptown.com/feed.xml">
+</head>
+
+<body>
+<a href="#main-content" class="skip-nav" style="position:absolute;top:-100%;left:50%;transform:translateX(-50%);background:#4A148C;color:white;padding:12px 24px;border-radius:0 0 8px 8px;z-index:99999;font-weight:700;transition:top 0.3s" onfocus="this.style.top='0'" onblur="this.style.top='-100%'">تخطي إلى المحتوى</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a class="logo-link" href="index.html">
+                    <img class="logo-img" fetchpriority="high" src="https://l.top4top.io/p_3669gm7v61.png" alt="VIP TOWN">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">الرئيسية</a>
+                    <a href="blog.html">المدونة</a>
+                    <a href="portfolio.html">الأعمال</a>
+                    <a href="contact.html">تواصل معنا</a>
+                </div>
+        <a href="javascript:void(0)" id="langToggle" onclick="var cl=document.documentElement.getAttribute('lang')==='ar'?'en':'ar';switchLanguage(cl);this.querySelector('span').textContent=cl==='ar'?'EN':'عربي'" style="display:inline-flex;align-items:center;gap:4px;padding:6px 14px;border-radius:20px;background:rgba(74,20,140,0.1);border:1px solid rgba(74,20,140,0.15);color:#4A148C;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;transition:all 0.3s;margin-left:10px"><i class="fas fa-globe" style="font-size:12px"></i><span>EN</span></a>
+      </nav>
+        </div>
+    </header>
+
+    <!-- Top Banner Ad -->
+    <div class="container" style="padding-top: 100px">
+        <div class="ad-top-banner">
+            <i class="fas fa-ad" style="margin-left: 10px"></i>
+            مساحة إعلانية 728x90
+        </div>
+    </div>
+
+    <!-- Main Layout with Sidebar -->
+    <div class="expanded-layout">
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <div class="content-section">
+                <h1 style="font-size: 42px; color: var(--primary); margin-bottom: 20px">أحدث المقالات والخدمات</h1>
+                <p style="font-size: 18px; color: var(--text-secondary); line-height: 1.8">
+                    نقدم لكم أفضل الحلول الرقمية المتكاملة مع محتوى حصري ومفيد
+                </p>
+            </div>
+
+            <!-- Inline Ad -->
+            <div class="ad-inline">
+                <h3 style="font-size: 24px; margin-bottom: 10px">هل تبحث عن حلول تسويقية؟</h3>
+                <p style="opacity: 0.95; margin-bottom: 15px">احصل على استشارة مجانية من خبرائنا</p>
+                <a href="contact.html"
+                    style="background: white; color: #f5576c; padding: 12px 30px; border-radius: 25px; text-decoration: none; font-weight: 700; display: inline-block">
+                    تواصل الآن
+                </a>
+            </div>
+
+            <div class="content-section">
+                <h2 style="color: var(--primary); margin-bottom: 20px"><i class="fas fa-blog"></i> من المدونة</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px">
+
+                    <a href="article-digital-marketing-strategies.html" style="text-decoration: none">
+                        <div class="hover-lift" style="background: #f9f9f9; padding: 20px; border-radius: 15px">
+                            <h4 style="color: var(--primary); font-size: 18px; margin-bottom: 10px">10 استراتيجيات تسويق
+                                رقمي</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px">لزيادة مبيعاتك في 2026</p>
+                        </div>
+                    </a>
+
+                    <a href="article-seo-guide.html" style="text-decoration: none">
+                        <div class="hover-lift" style="background: #f9f9f9; padding: 20px; border-radius: 15px">
+                            <h4 style="color: var(--primary); font-size: 18px; margin-bottom: 10px">دليل SEO للمبتدئين
+                            </h4>
+                            <p style="color: var(--text-secondary); font-size: 14px">تصدر نتائج البحث في 2026</p>
+                        </div>
+                    </a>
+
+                    <a href="article-instagram-guide.html" style="text-decoration: none">
+                        <div class="hover-lift" style="background: #f9f9f9; padding: 20px; border-radius: 15px">
+                            <h4 style="color: var(--primary); font-size: 18px; margin-bottom: 10px">دليل Instagram
+                                الشامل</h4>
+                            <p style="color: var(--text-secondary); font-size: 14px">إدارة احترافية لحساباتك</p>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Another Ad Space -->
+            <div class="ad-space"
+                style="min-height: 280px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border: none; color: white">
+                <div>
+                    <i class="fas fa-bullhorn" style="font-size: 48px; margin-bottom: 15px"></i>
+                    <h3 style="font-size: 24px">مساحة إعلانية 336x280</h3>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2 style="color: var(--primary); margin-bottom: 20px"><i class="fas fa-briefcase"></i> خدماتنا</h2>
+                <div style="display: grid; gap: 20px">
+
+                    <div class="hover-lift"
+                        style="background: linear-gradient(135deg, rgba(74, 20, 140, 0.05), rgba(255, 111, 0, 0.05)); padding: 25px; border-radius: 15px; border-right: 4px solid var(--secondary)">
+                        <h3 style="color: var(--primary); margin-bottom: 10px">
+                            <i class="fas fa-chart-line"></i> التسويق الرقمي
+                        </h3>
+                        <p style="color: var(--text-secondary)">حملات إعلانية متكاملة على جميع المنصات</p>
+                        <a href="service-marketing.html"
+                            style="color: var(--secondary); font-weight: 700; margin-top: 10px; display: inline-block">المزيد
+                            →</a>
+                    </div>
+
+                    <div class="hover-lift"
+                        style="background: linear-gradient(135deg, rgba(74, 20, 140, 0.05), rgba(255, 111, 0, 0.05)); padding: 25px; border-radius: 15px; border-right: 4px solid var(--secondary)">
+                        <h3 style="color: var(--primary); margin-bottom: 10px">
+                            <i class="fas fa-code"></i> تطوير المواقع
+                        </h3>
+                        <p style="color: var(--text-secondary)">مواقع احترافية بأحدث التقنيات</p>
+                        <a href="service-webdev.html"
+                            style="color: var(--secondary); font-weight: 700; margin-top: 10px; display: inline-block">المزيد
+                            →</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Sidebar with Ads -->
+        <aside>
+            <div class="ad-sidebar-space">
+                <div style="text-align: center; color: #999; font-size: 12px; margin-bottom: 15px">إعلان</div>
+                <div
+                    style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); height: 250px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 16px; font-weight: 700">
+                    300x250
+                </div>
+            </div>
+
+            <div class="ad-sidebar-space" style="margin-top: 20px">
+                <h3 style="color: var(--primary); font-size: 18px; margin-bottom: 15px">
+                    <i class="fas fa-fire"></i> الأكثر قراءة
+                </h3>
+                <div style="display: flex; flex-direction: column; gap: 15px">
+                    <a href="article-seo-guide.html"
+                        style="text-decoration: none; color: var(--text-primary); padding-bottom: 15px; border-bottom: 1px solid #eee">
+                        <div style="font-size: 14px; font-weight: 700">دليل SEO 2026</div>
+                        <div style="font-size: 12px; color: var(--text-secondary); margin-top: 5px">12 دقيقة قراءة</div>
+                    </a>
+                    <a href="article-flutter-vs-react.html"
+                        style="text-decoration: none; color: var(--text-primary); padding-bottom: 15px; border-bottom: 1px solid #eee">
+                        <div style="font-size: 14px; font-weight: 700">Flutter vs React Native</div>
+                        <div style="font-size: 12px; color: var(--text-secondary); margin-top: 5px">8 دقائق قراءة</div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="ad-sidebar-space" style="margin-top: 20px; background: var(--gradient-2); color: white">
+                <h3 style="font-size: 18px; margin-bottom: 10px">مساحة إعلانية</h3>
+                <p style="font-size: 14px; opacity: 0.9">300x600</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                &copy; 2026 <a href="https://my.bio/viptown-1" target="_blank">VIP TOWN Digital Solutions</a>. جميع
+                الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a class="whatsapp-float" aria-label="تواصل واتساب" href="https://wa.me/201552212300" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="translations.js"></script>
+    <script src="script.min.js"></script>
+
+    <!-- Parallax Effect Script -->
+    <script>
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.parallax-bg');
+            parallaxElements.forEach(el => {
+                el.style.transform = `translateY(${scrolled * 0.5}px)`;
+            });
+        });
+    </script>
+
+
+    <!-- Cookie Consent -->
+    <div id="cookieConsent" style="display:none;position:fixed;bottom:0;left:0;right:0;background:rgba(26,5,51,0.97);color:white;padding:20px;z-index:99999;backdrop-filter:blur(10px);font-family:'Tajawal',sans-serif;direction:rtl">
+        <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px">
+            <p style="margin:0;flex:1;min-width:200px;font-size:14px">🍪 نحن نستخدم ملفات تعريف الارتباط لتحسين تجربتك. باستمرارك في التصفح، فإنك توافق على <a href="privacy.html" style="color:#FF6F00;text-decoration:underline">سياسة الخصوصية</a></p>
+            <div style="display:flex;gap:10px">
+                <button onclick="acceptCookies()" style="background:linear-gradient(135deg,#FF6F00,#FF8F00);color:white;border:none;padding:10px 25px;border-radius:25px;cursor:pointer;font-family:'Tajawal',sans-serif;font-weight:700;font-size:14px">موافق</button>
+                <button onclick="declineCookies()" style="background:transparent;color:white;border:1px solid rgba(255,255,255,0.3);padding:10px 20px;border-radius:25px;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:14px">رفض</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="display:none;position:fixed;bottom:90px;left:25px;width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#4A148C,#7B1FA2);color:white;border:none;cursor:pointer;z-index:9998;box-shadow:0 4px 15px rgba(74,20,140,0.4);font-size:20px;transition:all 0.3s ease">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+    // Cookie Consent
+    if(!localStorage.getItem('cookieConsent')){document.getElementById('cookieConsent').style.display='block'}
+    function acceptCookies(){localStorage.setItem('cookieConsent','accepted');document.getElementById('cookieConsent').style.display='none'}
+    function declineCookies(){localStorage.setItem('cookieConsent','declined');document.getElementById('cookieConsent').style.display='none'}
+
+    // Back to Top
+    window.addEventListener('scroll',function(){var btn=document.getElementById('backToTop');if(btn){btn.style.display=window.scrollY>500?'flex':'none';btn.style.alignItems='center';btn.style.justifyContent='center'}});
+    </script>
+
+    
+
+    <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
+
+    
+
+    <script>localStorage.removeItem('darkMode');document.body.classList.remove('dark-mode');</script>
+    <script src="protection.js"></script>
+</body>
+
+</html>

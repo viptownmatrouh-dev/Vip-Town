@@ -1,0 +1,27 @@
+{
+  "name": "VIP TOWN Digital Solutions",
+  "short_name": "VIP TOWN",
+  "description": "شركة تسويق رقمي وتطوير مواقع متخصصة في الكويت، مصر، والخليج",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a0533",
+  "theme_color": "#4A148C",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "https://l.top4top.io/p_3669gm7v61.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://l.top4top.io/p_3669gm7v61.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["business", "marketing"],
+  "screenshots": [],
+  "prefer_related_applications": false
+}

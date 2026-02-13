@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VIP TOWN | تطوير تطبيقات الموبايل - iOS & Android</title>
+    <meta name="description"
+        content="تطوير تطبيقات موبايل احترافية iOS و Android بتقنيات: Flutter, React Native, Swift, Kotlin. تطبيقات سريعة وآمنة">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://viptown.com/service-mobile.html">
+    <meta name="theme-color" content="#4A148C">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://viptown.com/service-mobile.html">
+    <meta property="og:title" content="VIP TOWN | تطوير تطبيقات الموبايل - iOS & Android">
+    <meta property="og:description"
+        content="تطوير تطبيقات موبايل احترافية بتقنيات Flutter, React Native, Swift, Kotlin">
+    <meta property="og:image" content="https://l.top4top.io/p_3669gm7v61.png">
+    <meta property="og:locale" content="ar_EG">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VIP TOWN | تطوير تطبيقات الموبايل">
+    <meta name="twitter:description" content="تطبيقات iOS و Android احترافية بأحدث التقنيات">
+    <meta name="twitter:image" content="https://l.top4top.io/p_3669gm7v61.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Service","name":"تطوير تطبيقات الموبايل","provider":{"@type":"Organization","name":"VIP TOWN","url":"https://viptown.com"},"description":"تطوير تطبيقات iOS و Android بتقنيات Flutter, React Native, Swift, Kotlin","areaServed":["KW","EG","SA","AE"],"url":"https://viptown.com/service-mobile.html","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://viptown.com/"},{"@type":"ListItem","position":2,"name":"خدماتنا","item":"https://viptown.com/#services"},{"@type":"ListItem","position":3,"name":"تطبيقات الموبايل","item":"https://viptown.com/service-mobile.html"}]}}
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="styles.min.css" rel="stylesheet">
+    <link rel="icon" href="https://l.top4top.io/p_3669gm7v61.png" type="image/png">
+
+    <style>
+        .service-hero {
+            background: linear-gradient(135deg, #4A148C, #7B1FA2);
+            padding: 140px 0 100px;
+            color: white;
+        }
+
+        .platforms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .platform-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .platform-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 50px rgba(25, 118, 210, 0.2);
+        }
+
+        .platform-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .platform-card.ios .platform-icon {
+            color: #000;
+        }
+
+        .platform-card.android .platform-icon {
+            color: #3DDC84;
+        }
+
+        .platform-card.cross .platform-icon {
+            color: #1976D2;
+        }
+
+        .features-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .features-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 18px;
+        }
+
+        .features-list li i {
+            color: #1976D2;
+            font-size: 24px;
+        }
+    </style>
+
+    <!-- Google Analytics (replace G-EFBRE7K662 with your ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EFBRE7K662"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments) } gtag('js', new Date()); gtag('config', 'G-EFBRE7K662');</script>
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="VIP TOWN">
+    <!-- RSS -->
+    <link rel="alternate" type="application/rss+xml" title="مدونة VIP TOWN" href="https://viptown.com/feed.xml">
+
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كم تكلفة تطوير تطبيق موبايل؟","acceptedAnswer":{"@type":"Answer","text":"تختلف التكلفة حسب نوع التطبيق ومتطلباته. نقدم عرض سعر مخصص بعد دراسة مشروعك بالتفصيل. تواصل معنا للحصول على استشارة مجانية وعرض سعر دقيق."}},{"@type":"Question","name":"هل تطورون لـ iOS و Android معاً؟","acceptedAnswer":{"@type":"Answer","text":"نعم! نستخدم تقنيات Cross-Platform مثل Flutter و React Native لتطوير تطبيق واحد يعمل على iOS و Android معاً، مما يوفر الوقت والتكلفة."}},{"@type":"Question","name":"هل تنشرون التطبيق على المتاجر؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نتولى عملية نشر التطبيق على App Store و Google Play بالكامل، بما في ذلك إنشاء حسابات المطورين وتجهيز مواد النشر."}},{"@type":"Question","name":"هل تقدمون صيانة ودعم بعد الإطلاق؟","acceptedAnswer":{"@type":"Answer","text":"نعم، نقدم فترة ضمان 3-6 أشهر مجانية، ثم عقود صيانة شهرية تشمل التحديثات وإصلاح الأخطاء وإضافة ميزات جديدة."}}]}
+    </script>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-nav"
+        style="position:absolute;top:-100%;left:50%;transform:translateX(-50%);background:#4A148C;color:white;padding:12px 24px;border-radius:0 0 8px 8px;z-index:99999;font-weight:700;transition:top 0.3s"
+        onfocus="this.style.top='0'" onblur="this.style.top='-100%'">تخطي إلى المحتوى</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a class="logo-link" href="index.html">
+                    <img class="logo-img" fetchpriority="high" src="https://l.top4top.io/p_3669gm7v61.png"
+                        alt="VIP TOWN">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">الرئيسية</a>
+                    <a href="about.html">من نحن</a>
+                    <a href="index.html#services" class="active">خدماتنا</a>
+                    <a href="portfolio.html">سابقة أعمالنا</a>
+                    <a href="blog.html">المدونة</a>
+                    <a href="contact.html">تواصل معنا</a>
+                </div>
+                <a href="javascript:void(0)" id="langToggle"
+                    onclick="var cl=document.documentElement.getAttribute('lang')==='ar'?'en':'ar';switchLanguage(cl);this.querySelector('span').textContent=cl==='ar'?'EN':'عربي'"
+                    style="display:inline-flex;align-items:center;gap:4px;padding:6px 14px;border-radius:20px;background:rgba(74,20,140,0.1);border:1px solid rgba(74,20,140,0.15);color:#4A148C;font-family:'Tajawal',sans-serif;font-size:13px;font-weight:700;cursor:pointer;text-decoration:none;transition:all 0.3s;margin-left:10px"><i
+                        class="fas fa-globe" style="font-size:12px"></i><span>EN</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Service Hero -->
+
+    <!-- FAQ Section -->
+    <section id="main-content"
+        style="padding:80px 0;background:linear-gradient(135deg,rgba(74,20,140,0.03),rgba(255,111,0,0.03))">
+        <div class="container" style="max-width:900px">
+            <h2 style="text-align:center;font-size:36px;margin-bottom:50px;color:var(--primary)">❓ أسئلة شائعة</h2>
+            <div style="background:white;border-radius:16px;padding:25px 30px;margin-bottom:15px;box-shadow:0 2px 10px rgba(0,0,0,0.05);cursor:pointer"
+                onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='none'?'block':'none';this.querySelector('.faq-icon').textContent=this.querySelector('.faq-answer').style.display==='none'?'+':'-'">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                    <h3 style="color:var(--primary);font-size:18px;margin:0;flex:1">كم تكلفة تطوير تطبيق موبايل؟</h3>
+                    <span class="faq-icon"
+                        style="font-size:24px;color:var(--secondary);font-weight:700;margin-right:15px;width:30px;text-align:center">-</span>
+                </div>
+                <div class="faq-answer"
+                    style="display:block;margin-top:15px;color:var(--text-secondary);line-height:1.8;font-size:16px">
+                    تختلف التكلفة حسب نوع التطبيق ومتطلباته. نقدم عرض سعر مخصص بعد دراسة مشروعك بالتفصيل. تواصل معنا
+                    للحصول على استشارة مجانية وعرض سعر دقيق.</div>
+            </div>
+            <div style="background:white;border-radius:16px;padding:25px 30px;margin-bottom:15px;box-shadow:0 2px 10px rgba(0,0,0,0.05);cursor:pointer"
+                onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='none'?'block':'none';this.querySelector('.faq-icon').textContent=this.querySelector('.faq-answer').style.display==='none'?'+':'-'">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                    <h3 style="color:var(--primary);font-size:18px;margin:0;flex:1">هل تطورون لـ iOS و Android معاً؟
+                    </h3>
+                    <span class="faq-icon"
+                        style="font-size:24px;color:var(--secondary);font-weight:700;margin-right:15px;width:30px;text-align:center">+</span>
+                </div>
+                <div class="faq-answer"
+                    style="display:none;margin-top:15px;color:var(--text-secondary);line-height:1.8;font-size:16px">نعم!
+                    نستخدم تقنيات Cross-Platform مثل Flutter و React Native لتطوير تطبيق واحد يعمل على iOS و Android
+                    معاً، مما يوفر الوقت والتكلفة.</div>
+            </div>
+            <div style="background:white;border-radius:16px;padding:25px 30px;margin-bottom:15px;box-shadow:0 2px 10px rgba(0,0,0,0.05);cursor:pointer"
+                onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='none'?'block':'none';this.querySelector('.faq-icon').textContent=this.querySelector('.faq-answer').style.display==='none'?'+':'-'">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                    <h3 style="color:var(--primary);font-size:18px;margin:0;flex:1">هل تنشرون التطبيق على المتاجر؟</h3>
+                    <span class="faq-icon"
+                        style="font-size:24px;color:var(--secondary);font-weight:700;margin-right:15px;width:30px;text-align:center">+</span>
+                </div>
+                <div class="faq-answer"
+                    style="display:none;margin-top:15px;color:var(--text-secondary);line-height:1.8;font-size:16px">نعم،
+                    نتولى عملية نشر التطبيق على App Store و Google Play بالكامل، بما في ذلك إنشاء حسابات المطورين وتجهيز
+                    مواد النشر.</div>
+            </div>
+            <div style="background:white;border-radius:16px;padding:25px 30px;margin-bottom:15px;box-shadow:0 2px 10px rgba(0,0,0,0.05);cursor:pointer"
+                onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='none'?'block':'none';this.querySelector('.faq-icon').textContent=this.querySelector('.faq-answer').style.display==='none'?'+':'-'">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                    <h3 style="color:var(--primary);font-size:18px;margin:0;flex:1">هل تقدمون صيانة ودعم بعد الإطلاق؟
+                    </h3>
+                    <span class="faq-icon"
+                        style="font-size:24px;color:var(--secondary);font-weight:700;margin-right:15px;width:30px;text-align:center">+</span>
+                </div>
+                <div class="faq-answer"
+                    style="display:none;margin-top:15px;color:var(--text-secondary);line-height:1.8;font-size:16px">نعم،
+                    نقدم فترة ضمان 3-6 أشهر مجانية، ثم عقود صيانة شهرية تشمل التحديثات وإصلاح الأخطاء وإضافة ميزات
+                    جديدة.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-hero">
+        <div class="container" style="text-align: center;">
+            <h1>تطوير تطبيقات الموبايل</h1>
+            <p>تطبيقات احترافية لـ iOS و Android بأحدث التقنيات</p>
+            <a href="contact.html" class="cta-btn" style="background: linear-gradient(135deg, #4A148C, #7B1FA2); color: white; margin-top: 20px; padding: 14px 35px; border-radius: 30px; font-weight: 700;">احصل على
+                عرض سعر</a>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section style="padding: 80px 0;">
+        <div class="container">
+
+            <!-- Platforms -->
+            <div class="section-title" style="text-align: center;">
+                <h2>نطور تطبيقات لكل المنصات</h2>
+                <p>iOS, Android, أو كليهما - نحن نغطي كل احتياجاتك</p>
+            </div>
+
+            <div class="platforms-grid">
+                <div class="platform-card ios">
+                    <div class="platform-icon">
+                        <i class="fab fa-apple"></i>
+                    </div>
+                    <h3>تطبيقات iOS</h3>
+                    <p>تطبيقات iPhone و iPad باستخدام Swift أو SwiftUI</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 20px; text-align: right;">
+                        <li>✓ نشر على App Store</li>
+                        <li>✓ دعم جميع الأجهزة</li>
+                        <li>✓ تصميم متوافق مع iOS</li>
+                    </ul>
+                </div>
+
+                <div class="platform-card android">
+                    <div class="platform-icon">
+                        <i class="fab fa-android"></i>
+                    </div>
+                    <h3>تطبيقات Android</h3>
+                    <p>تطبيقات Android باستخدام Kotlin أو Java</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 20px; text-align: right;">
+                        <li>✓ نشر على Google Play</li>
+                        <li>✓ دعم جميع الشاشات</li>
+                        <li>✓ Material Design</li>
+                    </ul>
+                </div>
+
+                <div class="platform-card cross">
+                    <div class="platform-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>تطبيقات Cross-Platform</h3>
+                    <p>تطبيق واحد يعمل على iOS و Android</p>
+                    <ul style="list-style: none; padding: 0; margin-top: 20px; text-align: right;">
+                        <li>✓ Flutter</li>
+                        <li>✓ React Native</li>
+                        <li>✓ توفير في التكلفة والوقت</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Technologies -->
+            <div style="margin: 80px 0;">
+                <h2 style="text-align: center; font-size: 36px; margin-bottom: 40px;">التقنيات التي نستخدمها</h2>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #02569B, #13B9FD);">
+                            <i class="fas fa-mobile"></i>
+                        </div>
+                        <h3>Flutter</h3>
+                        <p>إطار عمل Google القوي لبناء تطبيقات native لـ iOS و Android من كود واحد</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #61DAFB, #21a1c4);">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <h3>React Native</h3>
+                        <p>تطوير تطبيقات بـ JavaScript مع أداء native حقيقي</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #FA7343, #FF9F43);">
+                            <i class="fab fa-swift"></i>
+                        </div>
+                        <h3>Swift / SwiftUI</h3>
+                        <p>لغة Apple الرسمية لتطبيقات iOS الأصلية بأفضل أداء</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" style="background: linear-gradient(135deg, #7F52FF, #A97BFF);">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h3>Kotlin / Java</h3>
+                        <p>تطوير تطبيقات Android أصلية بأحدث المعايير</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div
+                style="background: linear-gradient(135deg, rgba(25, 118, 210, 0.05), rgba(66, 165, 245, 0.05)); padding: 60px 40px; border-radius: 30px; margin: 60px 0;">
+                <h2 style="text-align: center; font-size: 36px; margin-bottom: 40px;">ما نقدمه في تطبيقاتنا</h2>
+
+                <ul class="features-list" style="list-style: none; padding: 0;">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>تصميم UI/UX احترافي ومتوافق مع كل منصة</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>تكامل مع APIs والخدمات الخارجية</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>نظام تسجيل دخول آمن (Email, SMS, Social Login)</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>إشعارات Push Notifications</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>تكامل مع بوابات الدفع (Apple Pay, Google Pay, etc.)</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>خرائط وتحديد المواقع GPS</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>قاعدة بيانات محلية وسحابية</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>كاميرا ومعرض الصور</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>دعم اللغات المتعددة</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>تحليلات الاستخدام Analytics</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>لوحة تحكم إدارية</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>اختبارات شاملة وضمان الجودة</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>نشر على المتاجر (App Store & Google Play)</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>دعم فني وتحديثات دورية</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- App Types -->
+            <div style="margin: 80px 0;">
+                <h2 style="text-align: center; font-size: 36px; margin-bottom: 40px;">أنواع التطبيقات التي نطورها</h2>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h3>تطبيقات التجارة الإلكترونية</h3>
+                        <p>متاجر كاملة مع سلة، دفع، شحن، وإدارة منتجات</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>تطبيقات الطلبات والتوصيل</h3>
+                        <p>مطاعم، محلات، توصيل - مع تتبع الطلبات</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-user-friends"></i>
+                        </div>
+                        <h3>تطبيقات التواصل الاجتماعي</h3>
+                        <p>منصات تفاعلية مع دردشة ومشاركة محتوى</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>تطبيقات الحجوزات</h3>
+                        <p>عيادات، صالونات، فنادق - نظام حجز متكامل</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>تطبيقات تعليمية</h3>
+                        <p>منصات تعليم إلكتروني، دورات، واختبارات</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>تطبيقات الأعمال</h3>
+                        <p>إدارة مشاريع، CRM، وأنظمة داخلية للشركات</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="padding: 80px 0; background: linear-gradient(135deg, #4A148C, #7B1FA2); color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="font-size: 42px; margin-bottom: 20px;">جاهز لتطوير تطبيقك؟</h2>
+            <p style="font-size: 20px; opacity: 0.95; margin-bottom: 35px;">تواصل معنا اليوم واحصل على استشارة مجانية
+            </p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="cta-btn"
+                    style="font-size: 18px; padding: 18px 45px; background: linear-gradient(135deg, #4A148C, #7B1FA2); color: white; border-radius: 30px; font-weight: 700;">تواصل معنا</a>
+                <a href="portfolio.html" class="cta-btn"
+                    style="font-size: 18px; padding: 18px 45px; background: transparent; border: 2px solid white;">شاهد
+                    أعمالنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                &copy; 2026 <a href="https://my.bio/viptown-1" target="_blank">VIP TOWN Digital Solutions</a>. جميع
+                الحقوق محفوظة.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a class="whatsapp-float" aria-label="تواصل واتساب" href="https://wa.me/201552212300" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="translations.js"></script>
+    <script src="script.min.js"></script>
+
+    <!-- Cookie Consent -->
+    <div id="cookieConsent"
+        style="display:none;position:fixed;bottom:0;left:0;right:0;background:rgba(26,5,51,0.97);color:white;padding:20px;z-index:99999;backdrop-filter:blur(10px);font-family:'Tajawal',sans-serif;direction:rtl">
+        <div
+            style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px">
+            <p style="margin:0;flex:1;min-width:200px;font-size:14px">🍪 نحن نستخدم ملفات تعريف الارتباط لتحسين تجربتك.
+                باستمرارك في التصفح، فإنك توافق على <a href="privacy.html"
+                    style="color:#FF6F00;text-decoration:underline">سياسة الخصوصية</a></p>
+            <div style="display:flex;gap:10px">
+                <button onclick="acceptCookies()"
+                    style="background:linear-gradient(135deg,#FF6F00,#FF8F00);color:white;border:none;padding:10px 25px;border-radius:25px;cursor:pointer;font-family:'Tajawal',sans-serif;font-weight:700;font-size:14px">موافق</button>
+                <button onclick="declineCookies()"
+                    style="background:transparent;color:white;border:1px solid rgba(255,255,255,0.3);padding:10px 20px;border-radius:25px;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:14px">رفض</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        style="display:none;position:fixed;bottom:90px;left:25px;width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#4A148C,#7B1FA2);color:white;border:none;cursor:pointer;z-index:9998;box-shadow:0 4px 15px rgba(74,20,140,0.4);font-size:20px;transition:all 0.3s ease">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Cookie Consent
+        if (!localStorage.getItem('cookieConsent')) { document.getElementById('cookieConsent').style.display = 'block' }
+        function acceptCookies() { localStorage.setItem('cookieConsent', 'accepted'); document.getElementById('cookieConsent').style.display = 'none' }
+        function declineCookies() { localStorage.setItem('cookieConsent', 'declined'); document.getElementById('cookieConsent').style.display = 'none' }
+
+        // Back to Top
+        window.addEventListener('scroll', function () { var btn = document.getElementById('backToTop'); if (btn) { btn.style.display = window.scrollY > 500 ? 'flex' : 'none'; btn.style.alignItems = 'center'; btn.style.justifyContent = 'center' } });
+    </script>
+
+
+
+    <script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(() => { }) }</script>
+
+
+
+    <script>localStorage.removeItem('darkMode'); document.body.classList.remove('dark-mode');</script>
+    <script src="protection.js"></script>
+</body>
+
+</html>

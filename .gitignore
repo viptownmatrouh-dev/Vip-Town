@@ -1,0 +1,10 @@
+# Temp files
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+test-protection.html
+fix_*.js
+audit.js
+verify.js
+add_protection.js

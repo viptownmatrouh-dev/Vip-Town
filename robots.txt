@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Sitemap: https://viptown.com/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+# Block search engines from Google Translate widget
+User-agent: *
+Disallow: /*_escaped_fragment_
+
+# Allow all images
+User-agent: Googlebot-Image
+Allow: /
+
+# Prevent crawling of translation widget
+Disallow: /translate_c
+Disallow: /translate_a
