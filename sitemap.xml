@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <!-- Homepage -->
   <url>
-    <loc>https://viptown.com/</loc>
+    <loc>https://viptown.site/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://viptown.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://viptown.com/en" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://viptown.site/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://viptown.site/en" />
   </url>
 
   <!-- About Us -->
   <url>
-    <loc>https://viptown.com/about.html</loc>
+    <loc>https://viptown.site/about.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -22,7 +22,7 @@
 
   <!-- Portfolio -->
   <url>
-    <loc>https://viptown.com/portfolio.html</loc>
+    <loc>https://viptown.site/portfolio.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -30,7 +30,7 @@
 
   <!-- Blog -->
   <url>
-    <loc>https://viptown.com/blog.html</loc>
+    <loc>https://viptown.site/blog.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -38,7 +38,7 @@
 
   <!-- Contact -->
   <url>
-    <loc>https://viptown.com/contact.html</loc>
+    <loc>https://viptown.site/contact.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -46,25 +46,25 @@
 
   <!-- Service Pages -->
   <url>
-    <loc>https://viptown.com/service-marketing.html</loc>
+    <loc>https://viptown.site/service-marketing.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://viptown.com/service-webdev.html</loc>
+    <loc>https://viptown.site/service-webdev.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://viptown.com/service-mobile.html</loc>
+    <loc>https://viptown.site/service-mobile.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://viptown.com/service-branding.html</loc>
+    <loc>https://viptown.site/service-branding.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -72,7 +72,7 @@
 
   <!-- Case Studies -->
   <url>
-    <loc>https://viptown.com/case-studies.html</loc>
+    <loc>https://viptown.site/case-studies.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -80,13 +80,13 @@
 
   <!-- Privacy & Terms -->
   <url>
-    <loc>https://viptown.com/privacy.html</loc>
+    <loc>https://viptown.site/privacy.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://viptown.com/terms.html</loc>
+    <loc>https://viptown.site/terms.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
@@ -94,91 +94,91 @@
 
   <!-- Article Pages -->
   <url>
-    <loc>https://viptown.com/article-digital-marketing-strategies.html</loc>
+    <loc>https://viptown.site/article-digital-marketing-strategies.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-web-technologies.html</loc>
+    <loc>https://viptown.site/article-web-technologies.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-instagram-guide.html</loc>
+    <loc>https://viptown.site/article-instagram-guide.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-seo-guide.html</loc>
+    <loc>https://viptown.site/article-seo-guide.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-google-ads-roi.html</loc>
+    <loc>https://viptown.site/article-google-ads-roi.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-ecommerce-conversion.html</loc>
+    <loc>https://viptown.site/article-ecommerce-conversion.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-flutter-vs-react.html</loc>
+    <loc>https://viptown.site/article-flutter-vs-react.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-copywriting.html</loc>
+    <loc>https://viptown.site/article-copywriting.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-data-driven.html</loc>
+    <loc>https://viptown.site/article-data-driven.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-digital-project.html</loc>
+    <loc>https://viptown.site/article-digital-project.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-google-analytics.html</loc>
+    <loc>https://viptown.site/article-google-analytics.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-logo-mistakes.html</loc>
+    <loc>https://viptown.site/article-logo-mistakes.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-marketing-team.html</loc>
+    <loc>https://viptown.site/article-marketing-team.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-video-marketing.html</loc>
+    <loc>https://viptown.site/article-video-marketing.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/article-website-security.html</loc>
+    <loc>https://viptown.site/article-website-security.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -186,55 +186,55 @@
 
   <!-- Project Pages -->
   <url>
-    <loc>https://viptown.com/project-ecommerce.html</loc>
+    <loc>https://viptown.site/project-ecommerce.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-education.html</loc>
+    <loc>https://viptown.site/project-education.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-fashion.html</loc>
+    <loc>https://viptown.site/project-fashion.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-fitness.html</loc>
+    <loc>https://viptown.site/project-fitness.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-food-delivery.html</loc>
+    <loc>https://viptown.site/project-food-delivery.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-medical.html</loc>
+    <loc>https://viptown.site/project-medical.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-news.html</loc>
+    <loc>https://viptown.site/project-news.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-realestate.html</loc>
+    <loc>https://viptown.site/project-realestate.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://viptown.com/project-restaurant.html</loc>
+    <loc>https://viptown.site/project-restaurant.html</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
